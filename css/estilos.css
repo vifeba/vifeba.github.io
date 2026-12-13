@@ -278,3 +278,70 @@ footer {
 .enlace-repo:hover {
   text-decoration: underline;
 }
+
+.cabecera-proyecto {
+  padding: 40px 30px 50px 30px;
+  background-color: #0d3b66;
+  color: white;
+  text-align: center;
+}
+
+.cabecera-proyecto h1 {
+  margin: 10px 0 0 0;
+  font-size: 42px;
+  font-weight: 800;
+}
+
+.cabecera-proyecto .etiquetas,
+.cabecera-proyecto .botones {
+  justify-content: center;
+}
+
+.volver {
+  color: #9cc7f0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.volver:hover {
+  text-decoration: underline;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.galeria figure {
+  margin: 0;
+  text-align: center;
+}
+
+.galeria img {
+  width: 100%;
+  max-width: 260px;
+  border-radius: 22px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+
+.galeria figcaption {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.captura {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+
+.lista li {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 750px) {
+  .galeria {
+    grid-template-columns: 1fr;
+  }
+}

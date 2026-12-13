@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blackjack | Vicent Fenoll</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/estilos.css" />
+  </head>
+
+  <body>
+    <nav class="menu">
+      <a href="../index.html" class="logo">VF</a>
+      <ul>
+        <li><a href="../index.html#sobre-mi">Sobre mí</a></li>
+        <li><a href="../index.html#proyectos">Proyectos</a></li>
+        <li><a href="../index.html#experiencia">Experiencia</a></li>
+        <li><a href="../index.html#formacion">Formación</a></li>
+        <li><a href="../index.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <header class="cabecera-proyecto">
+      <a href="../index.html#proyectos" class="volver">← Volver a proyectos</a>
+      <h1>Blackjack</h1>
+      <p class="rol">Juego de cartas en 2D</p>
+      <ul class="etiquetas">
+        <li>Unity</li>
+        <li>C#</li>
+      </ul>
+      <div class="botones">
+        <a href="https://github.com/vifeba/Blackjack" target="_blank" class="boton boton-claro"
+          >Ver código en GitHub</a
+        >
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>El proyecto</h2>
+        <p>
+          Juego de Blackjack contra la banca, hecho en Unity con C#. Fue mi
+          proyecto final de primer curso de DAM y lo hice yo solo. La crupier
+          es mi perra Leia.
+        </p>
+        <img
+          src="../img/blackjack-captura.png"
+          alt="Partida de Blackjack con la crupier y las cartas"
+          class="captura"
+        />
+      </section>
+
+      <section>
+        <h2>Cómo se juega</h2>
+        <ul class="lista">
+          <li>Al empezar se reparten 5 cartas boca abajo al jugador y 5 a la banca.</li>
+          <li><strong>HIT</strong> descubre la siguiente carta del jugador. Si pasa de 21, pierde.</li>
+          <li>
+            <strong>STAND</strong> hace que el jugador se plante y empieza el turno de
+            la banca, que saca cartas sola, una por segundo, hasta igualar o
+            superar al jugador o pasarse de 21.
+          </li>
+          <li>Al acabar la partida aparece el botón para reiniciar.</li>
+          <li>El marcador muestra en todo momento los puntos de cada uno y quién gana.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Cómo está hecho</h2>
+        <ul class="lista">
+          <li>
+            La clase <strong>Carta</strong> guarda el palo, el número o figura,
+            la puntuación y el sprite de cada carta.
+          </li>
+          <li>
+            La baraja de 52 cartas se crea con bucles a partir de una
+            <em>sprite sheet</em>.
+          </li>
+          <li>Las cartas se sacan al azar y se quitan de la baraja para que no se repitan.</li>
+          <li>El As cuenta como 11 o como 1 según convenga.</li>
+          <li>
+            El turno de la banca usa una corrutina para que las cartas salgan
+            de una en una.
+          </li>
+          <li>Para reiniciar se vuelve a cargar la escena.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>2026 Vicent Fenoll Barceló</p>
+    </footer>
+  </body>
+</html>
