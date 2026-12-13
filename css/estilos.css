@@ -1,0 +1,268 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", Arial, sans-serif;
+  color: #1f2937;
+  background-color: #eef3f8;
+  line-height: 1.6;
+}
+
+.menu {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  background-color: #0d3b66;
+  z-index: 10;
+}
+
+.logo {
+  color: white;
+  font-weight: 800;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+.menu ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.menu a:hover {
+  color: #9cc7f0;
+}
+
+.portada {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  padding: 70px 30px;
+  background-color: #0d3b66;
+  color: white;
+}
+
+.foto {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #1d5fa7;
+}
+
+.saludo {
+  margin: 0;
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+.portada h1 {
+  margin: 0;
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.rol {
+  margin: 8px 0 20px 0;
+  font-size: 22px;
+  color: #9cc7f0;
+  font-weight: 600;
+}
+
+.lema {
+  margin: 6px 0 20px 0;
+  font-weight: 300;
+}
+
+.botones {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.boton {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 6px;
+  background-color: #1d5fa7;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.boton:hover {
+  background-color: #3c82d6;
+}
+
+.boton-claro {
+  background-color: white;
+  color: #0d3b66;
+}
+
+.boton-claro:hover {
+  background-color: #d6e4f0;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  background-color: white;
+  margin: 30px 0;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  scroll-margin-top: 70px;
+}
+
+section h2 {
+  margin-top: 0;
+  color: #0d3b66;
+  border-bottom: 3px solid #1d5fa7;
+  display: inline-block;
+  padding-bottom: 4px;
+}
+
+.etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.etiquetas li {
+  background-color: #d6e4f0;
+  color: #0d3b66;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.pequenas li {
+  font-size: 12px;
+  padding: 4px 10px;
+}
+
+.tarjetas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.tarjeta {
+  border: 1px solid #d6e4f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.tarjeta-imagen {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 50px;
+  background-color: #0d3b66;
+  color: white;
+}
+
+.tarjeta-texto {
+  padding: 18px;
+}
+
+.tarjeta-texto h3 {
+  margin: 0 0 8px 0;
+}
+
+.estado {
+  display: inline-block;
+  background-color: #fff3cd;
+  color: #8a6d00;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.linea {
+  border-left: 3px solid #1d5fa7;
+  padding-left: 25px;
+}
+
+.puesto {
+  margin-bottom: 25px;
+}
+
+.puesto h3 {
+  margin: 4px 0;
+}
+
+.puesto p {
+  margin: 0;
+}
+
+.fecha {
+  color: #1d5fa7;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #0d3b66;
+  color: white;
+}
+
+@media (max-width: 750px) {
+  .menu ul {
+    display: none;
+  }
+
+  .portada {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .portada h1 {
+    font-size: 34px;
+  }
+
+  .botones {
+    justify-content: center;
+  }
+
+  .tarjetas {
+    grid-template-columns: 1fr;
+  }
+}
