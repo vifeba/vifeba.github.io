@@ -266,3 +266,15 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+.enlace-repo {
+  display: inline-block;
+  margin-top: 12px;
+  color: #1d5fa7;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.enlace-repo:hover {
+  text-decoration: underline;
+}
