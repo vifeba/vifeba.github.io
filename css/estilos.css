@@ -345,3 +345,39 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+.juego {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: black;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+
+.juego img,
+.juego iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+  object-fit: cover;
+}
+
+.boton-jugar {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 14px 40px;
+  font-size: 20px;
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+.aviso {
+  font-size: 14px;
+  color: #6b7280;
+}

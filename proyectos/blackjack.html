@@ -46,11 +46,14 @@
           proyecto final de primer curso de DAM y lo hice yo solo. La crupier
           es mi perra Leia.
         </p>
-        <img
-          src="../img/blackjack-captura.png"
-          alt="Partida de Blackjack con la crupier y las cartas"
-          class="captura"
-        />
+        <div class="juego" id="juego">
+          <img
+            src="../img/blackjack-captura.png"
+            alt="Partida de Blackjack con la crupier y las cartas"
+          />
+          <button class="boton boton-jugar" onclick="jugar()">Jugar</button>
+        </div>
+        <p class="aviso">Se juega con el ratón, en ordenador. Tarda unos segundos en cargar.</p>
       </section>
 
       <section>
@@ -89,6 +92,13 @@
         </ul>
       </section>
     </main>
+
+    <script>
+      function jugar() {
+        document.getElementById("juego").innerHTML =
+          '<iframe src="../juego/blackjack/index.html" title="Blackjack"></iframe>';
+      }
+    </script>
 
     <footer>
       <p>2026 Vicent Fenoll Barceló</p>
