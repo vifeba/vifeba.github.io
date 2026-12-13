@@ -32,7 +32,10 @@
         <li>C#</li>
       </ul>
       <div class="botones">
-        <a href="https://github.com/vifeba/Blackjack" target="_blank" class="boton boton-claro"
+        <a
+          href="https://github.com/vifeba/Blackjack"
+          target="_blank"
+          class="boton boton-claro"
           >Ver código en GitHub</a
         >
       </div>
@@ -43,8 +46,7 @@
         <h2>El proyecto</h2>
         <p>
           Juego de Blackjack contra la banca, hecho en Unity con C#. Fue mi
-          proyecto final de primer curso de DAM y lo hice yo solo. La crupier
-          es mi perra Leia.
+          proyecto final de primer curso de DAM. La crupier es mi perra Leia.
         </p>
         <div class="juego" id="juego">
           <img
@@ -53,21 +55,32 @@
           />
           <button class="boton boton-jugar" onclick="jugar()">Jugar</button>
         </div>
-        <p class="aviso">Se juega con el ratón, en ordenador. Tarda unos segundos en cargar.</p>
+        <p class="aviso">
+          Se juega con el ratón, en ordenador. Tarda unos segundos en cargar.
+        </p>
       </section>
 
       <section>
         <h2>Cómo se juega</h2>
         <ul class="lista">
-          <li>Al empezar se reparten 5 cartas boca abajo al jugador y 5 a la banca.</li>
-          <li><strong>HIT</strong> descubre la siguiente carta del jugador. Si pasa de 21, pierde.</li>
           <li>
-            <strong>STAND</strong> hace que el jugador se plante y empieza el turno de
-            la banca, que saca cartas sola, una por segundo, hasta igualar o
-            superar al jugador o pasarse de 21.
+            Al empezar se reparten 5 cartas boca abajo al jugador y 5 a la
+            banca.
+          </li>
+          <li>
+            <strong>HIT</strong> descubre la siguiente carta del jugador. Si
+            pasa de 21, pierde.
+          </li>
+          <li>
+            <strong>STAND</strong> hace que el jugador se plante y empieza el
+            turno de la banca, que saca cartas sola, una por segundo, hasta
+            igualar o superar al jugador o pasarse de 21.
           </li>
           <li>Al acabar la partida aparece el botón para reiniciar.</li>
-          <li>El marcador muestra en todo momento los puntos de cada uno y quién gana.</li>
+          <li>
+            El marcador muestra en todo momento los puntos de cada uno y quién
+            gana.
+          </li>
         </ul>
       </section>
 
@@ -82,11 +95,14 @@
             La baraja de 52 cartas se crea con bucles a partir de una
             <em>sprite sheet</em>.
           </li>
-          <li>Las cartas se sacan al azar y se quitan de la baraja para que no se repitan.</li>
+          <li>
+            Las cartas se sacan al azar y se quitan de la baraja para que no se
+            repitan.
+          </li>
           <li>El As cuenta como 11 o como 1 según convenga.</li>
           <li>
-            El turno de la banca usa una corrutina para que las cartas salgan
-            de una en una.
+            El turno de la banca usa una corrutina para que las cartas salgan de
+            una en una.
           </li>
           <li>Para reiniciar se vuelve a cargar la escena.</li>
         </ul>
